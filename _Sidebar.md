@@ -4,3 +4,4 @@
 * [Starting a battle](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Starting-a-Battle)
 * [Moves](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Moves)
   * [Graphic](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Graphic)
+* [Localization](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Localization)

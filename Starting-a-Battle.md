@@ -1,3 +1,3 @@
-To start a battle, you must set the main [player](https://heckntarnation.github.io/RPGBattleEngine/1.0/com/heckntarnation/rpgbattleengine/Cons/Player.html). You can start a battle by running Engine.startBattle(Enemy[], boolean).
+To start a battle, you must set the main [player](https://heckntarnation.github.io/RPGBattleEngine/1.0/com/heckntarnation/rpgbattleengine/Cons/Player.html). You can start a battle by running Engine.startBattle(boolean, Enemy...).
 
 The method takes an enemy array. The boolean taken in the method determines whether the player can run. True means the player can and false will remove the option to try and run.

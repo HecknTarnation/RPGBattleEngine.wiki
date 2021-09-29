@@ -1,4 +1,4 @@
-A player, companion, and enemy has an array of moves that it can use. To have a battle take place, you must make some moves and populate their arrays. Reference the [Move](https://coolninjagames.github.io/RPGBattleEngine/1.0/com/coolninja/rpgengine/Cons/Move.html) object to see it's constructor. You should also reference the [Graphic](https://coolninjagames.github.io/RPGBattleEngine/1.0/com/coolninja/rpgengine/Cons/Graphic.html) object as well since that is an optional part of a move. After creating a Move object, you can add it to an array:
+A player, companion, and enemy has an array of moves that it can use. To have a battle take place, you must make some moves and populate their arrays. Reference the [Move](https://coolninjagames.github.io/RPGBattleEngine/1.0/com/coolninja/rpgengine/Cons/Move.html) object to see its constructor. You should also reference the [Graphic](https://coolninjagames.github.io/RPGBattleEngine/1.0/com/coolninja/rpgengine/Cons/Graphic.html) object as well since that is an optional part of a move. After creating a Move object, you can add it to an array:
 
-* If its a player or companion, just call addMove(Move) on the player/companion object.
-* If its an enemy, then you must pass a Move[] in it's setMove(Move[]) method.
+* If it's a player or companion, just call addMove(Move) on the player/companion object.
+* If it's an enemy, then you must pass a Move[] in its setMoves(Move[]) method.

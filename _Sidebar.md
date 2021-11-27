@@ -6,3 +6,4 @@
   * [Graphic](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Graphic)
 ### Handlers
 * [Localization](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Localization)
+* [Lua](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Localization)

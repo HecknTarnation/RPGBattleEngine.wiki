@@ -7,3 +7,4 @@
 ### Handlers
 * [Localization](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Localization)
 * [Lua](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Lua)
+  * [Lua Documentation](https://github.com/CoolninjaGames/RPGBattleEngine/wiki/Lua-Documentation)
